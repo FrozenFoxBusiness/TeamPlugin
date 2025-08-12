@@ -1,0 +1,101 @@
+TeamSystem Plugin Command Guide
+Here is a full list of commands and their functions. Most commands can also be accessed through the main GUI by typing /team.
+
+Basic Commands (For all members)
+/team
+
+Usage: /team
+Description: Opens the main team menu GUI, where you can view your team's status, create a team, or see other teams.
+/team help
+
+Usage: /team help
+Description: Displays a list of available commands in the chat.
+/team leave
+
+Usage: /team leave
+Description: Allows a player to leave their current team. The team owner cannot leave; they must transfer ownership or disband the team first.
+/team msg
+
+Usage: /team msg Hello everyone!
+Description: Sends a private message to all online members of your team.
+Team Creation and Joining
+/team create
+
+Usage: /team create TeamTest Description
+Description: Creates a new team with the specified name and an optional description. You cannot be in a team already to use this.
+/team invite
+
+Usage: /team invite Steve
+Description: Invites another player to join your team. This requires the appropriate rank permission.
+/team accept
+
+Usage: /team accept
+Description: Accepts a pending invitation to join a team.
+Team Management Commands (Requires Rank Permissions)
+These commands typically require a player to be an Owner or have a rank with specific permissions configured in config.yml.
+
+/team promote
+
+Usage: /team promote Alex
+Description: Promotes a team member to a higher rank.
+/team demote
+
+Usage: /team demote Alex
+Description: Demotes a team member to a lower rank.
+/team kick
+
+Usage: /team kick Herobrine
+Description: Kicks a member from your team. You can only kick members of a lower rank than your own.
+/team pvp
+
+Usage: /team pvp
+Description: Toggles whether PvP (friendly fire) is enabled or disabled among team members.
+/team tag
+
+Usage: /team tag ATEAM
+Description: Changes the team's tag, which appears in chat.
+/team color
+
+Usage: /team color GOLD
+Description: Changes the color of the team's tag.
+/team rename
+
+Usage: /team rename TeamTest
+Description: (New Feature) Changes the team's official name. This can only be done by the team owner and may have a cooldown or cost, depending on the configuration.
+This feature can be disabled in config.yml.
+Team Alliance Commands (New Feature)
+This entire feature can be enabled or disabled in the config.yml. These commands are typically for team owners.
+
+/team ally add
+
+Usage: /team ally add The-Commandos
+Description: Sends an alliance request to another team.
+/team ally accept
+
+Usage: /team ally accept The-Commandos
+Description: Accepts a pending alliance request from another team.
+/team ally deny
+
+Usage: /team ally deny The-Commandos
+Description: Denies a pending alliance request.
+/team ally remove
+
+Usage: /team ally remove The-Commandos
+Description: Breaks an existing alliance with another team.
+/team ally list
+
+Usage: /team ally list
+Description: Shows a list of all teams you are currently allied with.
+Owner & Admin Commands
+/team transfer
+
+Usage: /team transfer Steve
+Description: (Owner Only) Transfers ownership of the team to another member.
+/team disband
+
+Usage: /team disband
+Description: (Owner Only) Permanently deletes the team. This action is irreversible.
+/team reload
+
+Usage: /team reload
+Description: (Admin Only) Reloads the config.yml and teams.yml files. Requires the teamsystem.admin permission.
